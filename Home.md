@@ -19,6 +19,9 @@ Como preambulo portanto dessa minha resposta, esse meu projeto deve ser livre de
 
 # Partido arquitetônico
 
-
+O Brasil teve o seu momento áureo da arquitetura com o modernismo, muito bem representado internacionalmente com representates de peso. O modernismo foi a resposta as mazelas e as benesses consquentes da revolução industrial e representou muito bem a sua época. 
+Ficamos muito tempo isolados do restante do mundo no período de didadura militar, saudosos de uma época de punjância. Mas já faz bastante tempo que o modernismo não nos representa, além de ter se subvertido no caminho, exagerando nos revestimentos e apelos meramente estéticos. Minha discussão não é estilística nem tampouco formal, mas de método de concepção e construção. É no mínimo desperdício de recursos, conceber e produzir arquitetura como fazíamos há 80 anos. 
+Passamos por um momento de grandes incertezas e intrensas mudanças que deveriam já estar afetando a nossa maneira de conceber e produzir arquitetura. Porém, segundo o professor Nilson José Machado, chefe do Departamento de Metodologia do Ensino e Educação Comparada, da faculdade de educação da Universidade de São Paulo, educação é um processo de conservação e transformação. Portanto, um edifício de uma entidade de educação para arquitetura é necessário ser conservador e trasnformador. Um edifício dicotômico, alias como todos somos na essência, numa atualidade onde todos são cheios de certezas, é necessário duvidar.
+Elementos conservadores do estilo modernista 
 
 
